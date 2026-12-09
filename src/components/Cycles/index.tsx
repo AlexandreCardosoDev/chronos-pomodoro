@@ -13,7 +13,7 @@ export function Cycles() {
   };
 
   const cycleStep = Array.from({ length: state.currentCycle });
-  console.log(cycleStep);
+
   return (
     <div className={styles.cycles}>
       <span>Ciclos:</span>
